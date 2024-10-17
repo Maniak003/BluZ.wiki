@@ -16,7 +16,7 @@
 <p>Конструкция с NaI(Tl) 10x40:<br></p>
 <img src="https://github.com/Maniak003/BluZ/blob/main/Documents/IMG_20240728_172522_902.jpg"BluZ" style="max-width: 100%;"><br>
 <img src="https://github.com/Maniak003/BluZ/blob/main/Documents/1719065322323.jpg"BluZ" style="max-width: 100%;"><br>
-<img src="https://github.com/Maniak003/BluZ/blob/main/Documents/IMG_20240614_151738_487%40-1616612328.jpg"BluZ" style="max-width: 100%;"><br>
+<img src="https://github.com/Maniak003/BluZ/blob/main/Documents/BluZ-1.png"BluZ" style="max-width: 100%;"><br>
 
 <p>Принципиальная схема:<br></p>
 <img src="https://github.com/Maniak003/BluZ/blob/main/Documents/BluZ.png"BluZ" style="max-width: 100%;">
