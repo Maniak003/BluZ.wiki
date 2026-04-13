@@ -7,7 +7,7 @@
 
 <p>
 <b>Приложение BluZ для управления прибором.</b><br>
-Доступно на  <a href=https://play.google.com/store/apps/details?id=ru.starline.bluz> Google Play </a> или на странице проекта.<br>
+Доступно на  <a href=https://github.com/Maniak003/BluZ/releases/download/BluZ/BluZ-release.apk> странице проекта </a><br>
 Работает под управлением Android. Под другие платформы, разработка не планируется.</p>
 
 <p>
